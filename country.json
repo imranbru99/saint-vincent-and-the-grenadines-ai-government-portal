@@ -1,0 +1,400 @@
+{
+  "name": "Saint Vincent and the Grenadines",
+  "slug": "saint-vincent-and-the-grenadines",
+  "iso2": "VC",
+  "accent": "#0072C6",
+  "capital": "Kingstown",
+  "officialName": "Saint Vincent and the Grenadines",
+  "tagline": "Kingstown desks for the Friday cabinet",
+  "population": "About 110,000",
+  "departmentsOnline": 6,
+  "languages": [
+    "English"
+  ],
+  "heroVariant": "banner",
+  "valueProps": [
+    "Names Prime Minister Godwin Friday and Governor-General Stanley John",
+    "Uses this Cabinet's portfolios, including health and wellness, and education with digital transformation",
+    "Routes by parish and town, from Kingstown and Calliaqua to Georgetown and the Grenadines"
+  ],
+  "priorityServices": [
+    "health",
+    "education",
+    "finance",
+    "security",
+    "agriculture",
+    "welfare"
+  ],
+  "nationalFocus": "Parish counters under Prime Minister Godwin Friday's Cabinet in Kingstown.",
+  "geo": {
+    "levels": [
+      "Parish",
+      "Town",
+      "Locality"
+    ],
+    "regions": [
+      {
+        "name": "Saint George",
+        "districts": [
+          {
+            "name": "Kingstown",
+            "areas": [
+              "Kingstown",
+              "Montrose"
+            ]
+          },
+          {
+            "name": "Calliaqua",
+            "areas": [
+              "Calliaqua",
+              "Villa"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Charlotte",
+        "districts": [
+          {
+            "name": "Georgetown",
+            "areas": [
+              "Georgetown",
+              "Byera"
+            ]
+          },
+          {
+            "name": "South Rivers",
+            "areas": [
+              "South Rivers",
+              "Colonarie"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Grenadines",
+        "districts": [
+          {
+            "name": "Bequia",
+            "areas": [
+              "Port Elizabeth",
+              "Paget Farm"
+            ]
+          },
+          {
+            "name": "Union Island",
+            "areas": [
+              "Clifton",
+              "Ashton"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Parliamentary constitutional monarchy. The Prime Minister leads the Cabinet. The Governor-General represents the King.",
+  "executive": "King Charles III is head of state. Stanley John is Governor-General. Godwin Friday is Prime Minister. Checked 2 December 2026.",
+  "repoDescription": "Saint Vincent and the Grenadines citizen desk for Prime Minister Godwin Friday's Cabinet in Kingstown, including Health and Wellness, Education, and the finance portfolio.",
+  "sources": [
+    "https://www.gov.vc/",
+    "https://en.wikipedia.org/wiki/Cabinet_of_Saint_Vincent_and_the_Grenadines"
+  ],
+  "ministries": [
+    {
+      "slug": "health",
+      "name": "Ministry of Health and Wellness",
+      "icon": "HeartPulse",
+      "description": "The health and wellness portfolio in the Friday cabinet, which also carries the energy brief alongside clinical services.",
+      "services": [
+        {
+          "name": "Clinic card",
+          "description": "Open a card at the clinic for your town."
+        },
+        {
+          "name": "Hospital referral",
+          "description": "Ask the clinic for a referral into the public hospital."
+        },
+        {
+          "name": "Wellness-programme enquiry",
+          "description": "Ask whether a wellness programme is running in your town."
+        }
+      ],
+      "commonIssues": [
+        "Card still held in another parish",
+        "Referral has no clinic stamp",
+        "Programme advertised without a parish"
+      ],
+      "documentTips": [
+        "Bring a photo identity document.",
+        "The hospital looks for the stamp and the date."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Open a clinic card",
+          "steps": [
+            {
+              "title": "Name the parish",
+              "body": "Kingstown and Georgetown are different clinics."
+            },
+            {
+              "title": "Keep the stamped slip",
+              "body": "Do not travel on an unsigned note."
+            },
+            {
+              "title": "Name the town",
+              "body": "A national poster is not an enrolment."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education",
+      "name": "Ministry of Education, Vocational Training and Digital Transformation",
+      "icon": "GraduationCap",
+      "description": "The education portfolio covering schools, vocational training, innovation and digital transformation.",
+      "services": [
+        {
+          "name": "Public-school place",
+          "description": "Apply for a place in a public school."
+        },
+        {
+          "name": "Vocational-course enrolment",
+          "description": "Enrol a learner in a vocational course."
+        },
+        {
+          "name": "School-record extract",
+          "description": "Request the school record an employer has asked to see."
+        }
+      ],
+      "commonIssues": [
+        "School says the town is outside its zone",
+        "Course full for the parish",
+        "Record uses an old spelling"
+      ],
+      "documentTips": [
+        "The birth certificate and the parent's identity are required.",
+        "Name the parish and the last school attended."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Apply for a public-school place",
+          "steps": [
+            {
+              "title": "Name the town",
+              "body": "Bequia and Kingstown do not share one roll."
+            },
+            {
+              "title": "Name the parish",
+              "body": "A national notice is not a class list."
+            },
+            {
+              "title": "Match the birth certificate",
+              "body": "Two spellings cause the extract to be questioned."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "finance",
+      "name": "Ministry of Finance",
+      "icon": "Banknote",
+      "description": "The finance, legal-affairs and economic-planning portfolio held with the Prime Minister.",
+      "services": [
+        {
+          "name": "Tax-account question",
+          "description": "Ask inland revenue about a tax account."
+        },
+        {
+          "name": "Receipt copy",
+          "description": "Ask for a copy of a treasury receipt already paid."
+        },
+        {
+          "name": "Planning-clearance pointer",
+          "description": "Ask whether an economic-planning clearance is required before a small project starts."
+        }
+      ],
+      "commonIssues": [
+        "Account still filed in another town",
+        "Copy requested without the month",
+        "Question sent with no site"
+      ],
+      "documentTips": [
+        "Quote any account number and the town.",
+        "Give the payer, the amount and the month."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Ask about a tax account",
+          "steps": [
+            {
+              "title": "Name the town",
+              "body": "A business name is not unique."
+            },
+            {
+              "title": "Give the month",
+              "body": "The treasury will not search a whole year on a first name."
+            },
+            {
+              "title": "Name the town",
+              "body": "A verbal plan is not a clearance."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "security",
+      "name": "Ministry of National Security and Immigration",
+      "icon": "Shield",
+      "description": "The national-security and immigration portfolio held by the deputy prime minister.",
+      "services": [
+        {
+          "name": "Police-clearance request",
+          "description": "Request a police clearance for work or travel."
+        },
+        {
+          "name": "Immigration-file enquiry",
+          "description": "Ask about an immigration file already lodged."
+        },
+        {
+          "name": "Lost-document report",
+          "description": "File a lost-document report before another ministry replaces a paper."
+        }
+      ],
+      "commonIssues": [
+        "Clearance delayed because prints were not taken",
+        "File number not recognised",
+        "Report missing the station and the date"
+      ],
+      "documentTips": [
+        "The passport and a stated purpose are required.",
+        "Quote the file number and the passport number."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Request a police clearance",
+          "steps": [
+            {
+              "title": "State the purpose",
+              "body": "A clearance for one purpose is not reused for another."
+            },
+            {
+              "title": "Use both numbers",
+              "body": "A name search is not reliable."
+            },
+            {
+              "title": "Keep the report number",
+              "body": "Education and finance desks ask for it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agriculture",
+      "name": "Ministry of Agriculture, Forestry and Rural Transformation",
+      "icon": "Trees",
+      "description": "The agriculture portfolio covering forestry and rural transformation. Residents file this with the office that holds the portfolio.",
+      "services": [
+        {
+          "name": "Farmer listing",
+          "description": "List a holding with the agriculture office."
+        },
+        {
+          "name": "Forestry-use question",
+          "description": "Ask whether a household wood-use paper is required."
+        },
+        {
+          "name": "Rural-programme check",
+          "description": "Ask whether a listed farmer is on a rural-transformation list."
+        }
+      ],
+      "commonIssues": [
+        "Holding described only as near the windward road",
+        "Request missing the locality",
+        "Name missing after a town move"
+      ],
+      "documentTips": [
+        "Name the town and the crop.",
+        "Describe the locality."
+      ],
+      "guidedFlows": [
+        {
+          "title": "List a farm holding",
+          "steps": [
+            {
+              "title": "Name the town",
+              "body": "The office files by town."
+            },
+            {
+              "title": "Describe the locality",
+              "body": "A parish name is too broad."
+            },
+            {
+              "title": "Quote the number",
+              "body": "A new list is not opened under a different spelling."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "welfare",
+      "name": "Ministry of Social Welfare and Community Empowerment",
+      "icon": "HandHeart",
+      "description": "The social-welfare portfolio, which also covers disaster management and national heritage in this Cabinet.",
+      "services": [
+        {
+          "name": "Assistance application",
+          "description": "Apply for social assistance through the parish office."
+        },
+        {
+          "name": "Disaster-list registration",
+          "description": "Ask to be added to a disaster-assistance list after a storm."
+        },
+        {
+          "name": "Payment complaint",
+          "description": "Report a missed assistance payment."
+        }
+      ],
+      "commonIssues": [
+        "Application missing the household documents",
+        "Registration missing the town",
+        "Complaint has no identity number and no month"
+      ],
+      "documentTips": [
+        "Every person you list needs an identity document.",
+        "Name the town and the house."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Apply for social assistance",
+          "steps": [
+            {
+              "title": "List the household",
+              "body": "The office will not guess who lives in the house."
+            },
+            {
+              "title": "Name the town",
+              "body": "A parish-wide note will not place the house."
+            },
+            {
+              "title": "Quote the month",
+              "body": "A general complaint with no month is closed."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
